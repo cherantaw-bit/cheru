@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chernet Zelalem - Portfolio</title>
+<style>
+ body { font-family: 'Inter', sans-serif; margin: 0; background: #0e4132; color: white; transition: 0.3s; }
+ body.light { background: #fdfdfd; color: #222; }
+ nav { backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+ section h1 { font-weight: 700; letter-spacing: -1px; }
+ .container { max-width: 1100px; margin: auto; padding: 20px; }
+ .section { margin-top: 60px; }
+ .works { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+ .works img { width: 100%; border-radius: 16px; opacity: 0; transform: translateY(20px); animation: fadeInUp 0.7s forwards; box-shadow: 0 8px 20px rgba(0,0,0,0.15); transition: transform .3s; }
+ .works img:hover { transform: scale(1.03); }
+ @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); }}
+ button.theme-toggle { padding: 10px 20px; border:none; border-radius:8px; cursor:pointer; background:white; color:black; font-weight:600; box-shadow:0 4px 12px rgba(0,0,0,0.2); }
+ footer { margin-top: 80px; opacity: 0.7; font-size: 14px; }
+ .qr img { border-radius: 12px; box-shadow:0 8px 20px rgba(0,0,0,0.3); }
+@media (max-width: 768px) {
+ nav div a { margin-right: 10px; font-size: 14px; }
+ section h1 { font-size: 32px; }
+ section p { font-size: 16px; }
+ .works { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 15px; }
+ .container { padding: 15px; }
+ button.theme-toggle { width: 100%; margin-top: 20px; }
+}
+
+@media (max-width: 480px) {
+ nav { flex-direction: column; text-align: center; padding: 10px; }
+ nav div { margin-top: 10px; }
+ section { padding: 40px 10px; }
+ section h1 { font-size: 28px; }
+ .works img { border-radius: 12px; }
+ .qr img { width: 140px; }
+}
+/* Mobile-friendly polish */
+@media (max-width: 768px) {
+  nav { padding: 12px 16px; }
+  nav div a { margin-right: 12px; font-size: 15px; }
+  section { padding: 60px 15px !important; }
+  section h1 { font-size: 34px !important; }
+  section p { font-size: 18px !important; }
+  .works { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .works img { border-radius: 12px; }
+  .qr img { width: 150px; }
+}
+
+@media (max-width: 480px) {
+  nav { flex-direction: column; gap: 10px; }
+  nav div { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  section h1 { font-size: 28px !important; }
+  section p { font-size: 16px !important; }
+  .container { padding: 10px; }
+  .works { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+  button.theme-toggle { width: 100%; padding: 12px; }
+  footer { font-size: 12px; }
+}
+</style>
+<script>
+function toggleTheme(){
+ document.body.classList.toggle('light');
+}
+</script>
+</head>
+<body>
+<script>
+// Smooth scroll animations
+const observer = new IntersectionObserver(entries => {
+ entries.forEach(entry => {
+   if(entry.isIntersecting){ entry.target.classList.add('visible'); }
+ })
+});
+window.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('.scroll-in').forEach(el=>observer.observe(el));
+});
+</script>
+<nav style="display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:#094d38;position:sticky;top:0;z-index:10;">
+  <div style="font-weight:bold;font-size:20px;">Chernet Zelalem</div>
+  <div>
+    <a href="#about" style="margin-right:15px;color:white;text-decoration:none;">About</a>
+    <a href="#works" style="margin-right:15px;color:white;text-decoration:none;">Works</a>
+    <a href="#contact" style="color:white;text-decoration:none;">Contact</a>
+  </div>
+</nav>
+<section style="text-align:center;padding:80px 20px;background: linear-gradient(135deg,#0f6047,#0c4b38);color:white;" class="scroll-in">"text-align:center;padding:60px 20px;">
+  <h1 style="font-size:52px;font-weight:800;margin-bottom:15px;letter-spacing:-1px;" style="font-size:48px;margin-bottom:10px;">Graphic Designer</h1>
+  <p style="font-size:22px;opacity:0.9;">Branding • Print • Social Media Design</p>
+</section>
+<div class="container">
+  <h1>Chernet Zelalem</h1>
+  <h3>Graphic Designer</h3>
+  <p class="contact">📞 0996757878<br>✉️ chernetze7@gmail.com</p>
+
+  <div class="section" id="about">
+    <h2>About Me</h2>
+    <p>I am a highly motivated and creative designer specializing in clean, modern visuals. My core strengths include branding, print design, and social media content creation. I work with Adobe Photoshop and Adobe Illustrator to deliver high‑impact solutions.</p>
+  </div>
+
+  <div class="section" id="works">
+    <h2>Selected Works</h2>
+    <div class="works scroll-in">
+      <img src="real_work1.png" alt="Project 1" />
+      <img src="real_work2.png" alt="Project 2" />
+      <img src="real_work3.png" alt="Project 3" />
+      <img src="real_work4.png" alt="Project 4" />
+      <img src="real_work5.png" alt="Project 5" />
+      <img src="real_work6.png" alt="Project 6" />
+    </div>
+      <img src="portfolio_111738.png" alt="Portfolio Works" />
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Availability</h2>
+    <p>I’m available for part‑time or freelance work in Addis Ababa, Ethiopia.</p>
+  </div>
+
+  <button class="theme-toggle" onclick="toggleTheme()">Toggle Dark/Light Mode</button>
+
+<div class="section" id="qr" style="text-align:center;margin-top:60px;">
+  <h2>Share My Portfolio</h2>
+  <p>Scan the QR code to view online:</p>
+  <img src="portfolio_qr.png" alt="QR Code" style="width:180px;">
+</div>
+<div class="section scroll-in" style="text-align:center;margin-top:40px;">
+<h2>Hosting Instructions</h2>
+<p>You can host this site easily on GitHub Pages or Netlify.</p>
+<ol style="text-align:left;max-width:500px;margin:auto;">
+<li><strong>GitHub Pages:</strong> Create a repository → Upload this HTML → Enable Pages → Done.</li>
+<li><strong>Netlify:</strong> Drag and drop this file into Netlify → It deploys instantly.</li>
+</ol>
+</div>
+<footer>© 2025 Chernet Zelalem - Portfolio Website</footer>
+</div>
+</body>
+</html>
